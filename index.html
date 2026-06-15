@@ -1,0 +1,702 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRO IMMOB – Agence Immobilière à Alger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ── HEADER ── -->
+  <header id="header">
+    <a href="#" class="logo">
+      <img src="images/logo.png" alt="PRO IMMOB logo" id="logoImg" onerror="this.style.display='none'">
+    </a>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#biens">Rechercher</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn-contact">Contactez-nous</a>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="accueil">
+    <div class="hero-video-wrap">
+      <video src="videos/hero.mp4" autoplay muted loop playsinline></video>
+    </div>
+    <div class="hero-pattern"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span></span> Agence immobilière agréée · Alger
+      </div>
+      <h1>Trouvez des biens immobiliers<br><em>à Alger</em></h1>
+      <p>Achetez, vendez ou investissez en toute confiance</p>
+
+      <!-- Search card -->
+      <div class="search-card">
+        <div class="search-tabs">
+          <button class="search-tab active" onclick="setTab(this)">Vente</button>
+          <button class="search-tab" onclick="setTab(this)">Location</button>
+          <button class="search-tab" onclick="setTab(this)">Commercial</button>
+          <button class="search-tab" onclick="setTab(this)">Terrain</button>
+        </div>
+        <div class="search-fields">
+          <div class="field-group">
+            <label>Localisation</label>
+            <select>
+              <option value="">Toutes les zones</option>
+              <option>Bab Ezzouar</option>
+              <option>Hydra</option>
+              <option>Ben Aknoun</option>
+              <option>Dely Ibrahim</option>
+              <option>Kouba</option>
+              <option>El Biar</option>
+              <option>Bir Khadem</option>
+              <option>El Mouradia</option>
+              <option>Sidi M'Hamed</option>
+              <option>El Achour</option>
+              <option>Chéraga</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label>Type de bien</label>
+            <select>
+              <option value="">Tous les types</option>
+              <option>Appartement</option>
+              <option>Bureau</option>
+              <option>Maison</option>
+              <option>Villa</option>
+              <option>Studio</option>
+              <option>Local commercial</option>
+              <option>Terrain</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label>Chambres</label>
+            <select>
+              <option value="">Toutes</option>
+              <option>1 chambre</option>
+              <option>2 chambres</option>
+              <option>3 chambres</option>
+              <option>4 chambres</option>
+              <option>5+ chambres</option>
+            </select>
+          </div>
+          <button class="btn-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.35-4.35" />
+            </svg>
+            Rechercher
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Biens vendus</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="stat">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">Années d'expérience</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="stat">
+        <div class="stat-num">98%</div>
+        <div class="stat-label">Clients satisfaits</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="stat">
+        <div class="stat-num">12</div>
+        <div class="stat-label">Wilayas couvertes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BIENS EN VEDETTE ── -->
+  <section id="biens">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-label">Nos annonces</div>
+        <h2 class="section-title">Biens en vedette</h2>
+        <p class="section-sub">Découvrez notre sélection de propriétés soigneusement choisies à Alger.</p>
+      </div>
+      <a href="#" class="see-all">
+        Voir toutes les annonces
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="properties-grid">
+
+      <!-- Card 1 -->
+      <div class="property-card reveal">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80&auto=format&fit=crop"
+            alt="Appartement F4">
+          <span class="card-badge">Vente</span>
+          <button class="card-fav" aria-label="Favori">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <div class="card-price">14 500 000 DA <span>/ bien</span></div>
+          <div class="card-title">Appartement F4 standing – Bab Ezzouar</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Cité Smail Yefsah, Bab Ezzouar
+          </div>
+          <div class="card-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              105 m²
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 22v-8m0-5V3m18 19v-5m0-8V3M1 14h6M17 8h6M9 3v18M15 3v18" />
+              </svg>
+              4 pièces
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              </svg>
+              3ᵉ étage
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="property-card reveal">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80&auto=format&fit=crop"
+            alt="Villa">
+          <span class="card-badge">Vente</span>
+          <button class="card-fav" aria-label="Favori">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <div class="card-price">48 000 000 DA <span>/ bien</span></div>
+          <div class="card-title">Villa moderne avec jardin – Hydra</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Hydra, Alger
+          </div>
+          <div class="card-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              320 m²
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 22v-8m0-5V3m18 19v-5m0-8V3M1 14h6M17 8h6M9 3v18M15 3v18" />
+              </svg>
+              6 pièces
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              </svg>
+              Jardin 150m²
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="property-card reveal">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80&auto=format&fit=crop"
+            alt="Terrain">
+          <span class="card-badge terrain">Terrain</span>
+          <button class="card-fav" aria-label="Favori">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <div class="card-price">22 000 000 DA <span>/ bien</span></div>
+          <div class="card-title">Terrain constructible 800m² – Dely Ibrahim</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Dely Ibrahim, Alger
+          </div>
+          <div class="card-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              800 m²
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+              COS: 0.6
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+              Viabilisé
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="property-card reveal">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=80&auto=format&fit=crop"
+            alt="Studio">
+          <span class="card-badge location">Location</span>
+          <button class="card-fav" aria-label="Favori">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <div class="card-price">45 000 DA <span>/ mois</span></div>
+          <div class="card-title">Studio meublé tout équipé – Kouba</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Kouba, Alger
+          </div>
+          <div class="card-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              38 m²
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 22v-8m0-5V3m18 19v-5m0-8V3M1 14h6M17 8h6M9 3v18M15 3v18" />
+              </svg>
+              1 pièce
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              </svg>
+              2ᵉ étage
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="property-card reveal">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80&auto=format&fit=crop"
+            alt="Bureau">
+          <span class="card-badge">Vente</span>
+          <button class="card-fav" aria-label="Favori">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <div class="card-price">9 800 000 DA <span>/ bien</span></div>
+          <div class="card-title">Bureau standing – Tour El Bachir</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Sidi M'Hamed, Alger
+          </div>
+          <div class="card-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              75 m²
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+              Open space
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              </svg>
+              5ᵉ étage
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="property-card reveal">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80&auto=format&fit=crop"
+            alt="Maison">
+          <span class="card-badge">Vente</span>
+          <button class="card-fav" aria-label="Favori">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </button>
+        </div>
+        <div class="card-body">
+          <div class="card-price">31 500 000 DA <span>/ bien</span></div>
+          <div class="card-title">Maison individuelle F5 – El Biar</div>
+          <div class="card-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            El Biar, Alger
+          </div>
+          <div class="card-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              190 m²
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 22v-8m0-5V3m18 19v-5m0-8V3M1 14h6M17 8h6M9 3v18M15 3v18" />
+              </svg>
+              5 pièces
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              </svg>
+              R+2
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── À PROPOS ── -->
+  <section id="apropos">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-image-main">
+          <img src="https://images.unsplash.com/photo-1723110994499-df46435aa4b3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGElMjByZWFsJTIwZXN0YXRlfGVufDB8fDB8fHww"
+            alt="Bureau PRO IMMOB">
+        </div>
+        <div class="about-badge-float">
+          <div class="num">8+</div>
+          <div class="lbl">Années d'expérience</div>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <div class="section-label">À propos</div>
+        <h2 class="section-title">Une agence de confiance au cœur d'Alger</h2>
+        <p class="section-sub">
+          PRO IMMOB est une agence immobilière agréée, spécialisée dans la vente d'appartements et de terrains à Alger.
+          Implantée à Bab Ezzouar depuis plus de 8 ans, nous accompagnons nos clients à chaque étape de leurs projets
+          immobiliers avec professionnalisme et transparence.
+        </p>
+
+        <div class="about-pills">
+          <div class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+            Agréée & certifiée
+          </div>
+          <div class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            Équipe expérimentée
+          </div>
+          <div class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Transactions sécurisées
+          </div>
+          <div class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            Disponible 7j/7
+          </div>
+        </div>
+
+        <p style="color:var(--gray-600);font-size:.9rem;line-height:1.7;font-weight:300;">
+          Notre équipe de conseillers qualifiés vous offre un service personnalisé, de l'estimation de votre bien
+          jusqu'à la signature chez le notaire. Nous traitons chaque dossier avec rigueur et discrétion, en veillant à
+          protéger vos intérêts à chaque étape.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section id="services">
+    <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto;">
+      <div class="section-label" style="justify-content:center;">Nos services</div>
+      <h2 class="section-title">Ce que nous faisons pour vous</h2>
+      <p class="section-sub" style="margin:0 auto;">Un accompagnement complet pour tous vos projets immobiliers, de la
+        première visite à la remise des clés.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+            <polyline points="9 22 9 12 15 12 15 22" />
+          </svg>
+        </div>
+        <h3>Vente immobilière</h3>
+        <p>Mise en valeur de votre bien, large diffusion et suivi personnalisé jusqu'à la signature chez le notaire.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.35-4.35" />
+          </svg>
+        </div>
+        <h3>Recherche & achat</h3>
+        <p>Nous trouvons le bien qui correspond à vos critères et vous accompagnons dans toutes les démarches
+          administratives.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+            <line x1="6" y1="1" x2="6" y2="4" />
+            <line x1="10" y1="1" x2="10" y2="4" />
+            <line x1="14" y1="1" x2="14" y2="4" />
+          </svg>
+        </div>
+        <h3>Location</h3>
+        <p>Gestion complète de vos locations : sélection des locataires, rédaction des baux et suivi administratif.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </div>
+        <h3>Partenariat</h3>
+        <p>Promoteurs, investisseurs et constructeurs : nous développons des partenariats durables et mutuellement
+          bénéfiques.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label reveal">Contact</div>
+        <h2 class="section-title reveal">Parlons de votre projet</h2>
+        <p class="section-sub reveal">Notre équipe est disponible pour répondre à toutes vos questions et vous
+          accompagner dans votre projet immobilier.</p>
+
+        <div style="margin-top:40px;">
+          <div class="contact-item reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="contact-detail">
+              <h4>Adresse</h4>
+              <p>En face de l'université Bab Ezzouar<br>Cité Smail Yefsah (2068 Lgts)<br>Bab Ezzouar, Alger, Algérie</p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.09h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <div class="contact-detail">
+              <h4>Téléphone</h4>
+              <a href="tel:+213550000001">+213 540 578 210</a><br>
+              <a href="tel:+213550000002">+213 550 065 183</a><br>
+              <a href="tel:+213550000002">+213 556 170 343</a><br>
+              <a href="tel:+213550000003">+213 550 063 768</a>
+            </div>
+          </div>
+
+          <div class="contact-item reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div class="contact-detail">
+              <h4>Email</h4>
+              <a href="mailto:contact@proimmob.dz">contact@proimmob.dz</a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <a href="https://wa.me/213550000001" class="btn-whatsapp" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              Contacter sur WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card reveal">
+        <h3>Envoyer un message</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nom complet</label>
+            <input type="text" placeholder="Votre nom">
+          </div>
+          <div class="form-group">
+            <label>Téléphone</label>
+            <input type="tel" placeholder="+213 540 578 210">
+          </div>
+          <div class="form-group">
+            <label>Type de demande</label>
+            <select>
+              <option>Achat / Vente</option>
+              <option>Location</option>
+              <option>Terrain</option>
+              <option>Partenariat</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Décrivez votre projet immobilier..."></textarea>
+          </div>
+          <button class="btn-send">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Envoyer le message
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>PRO IMMOB</span>
+        </div>
+        <p>Agence immobilière agréée spécialisée dans la vente d'appartements et de terrains à Alger. Votre partenaire
+          de confiance depuis plus de 8 ans.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#biens">Biens en vedette</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="#">En face Université Bab Ezzouar</a></li>
+          <li><a href="#">Cité Smail Yefsah (2068 Lgts)</a></li>
+          <li><a href="#">Bab Ezzouar, Alger</a></li>
+          <li><a href="tel:+213550000001">+213 540 578 210</a></li>
+          <li><a href="mailto:contact@proimmob.dz">contact@proimmob.dz</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 PRO IMMOB. Tous droits réservés.</span>
+      <span>Agence Agréée · Alger, Algérie</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
